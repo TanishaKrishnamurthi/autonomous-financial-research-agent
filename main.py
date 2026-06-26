@@ -98,25 +98,35 @@
 # )
 
 # print(report)
-from agent.executor_agent import executor_agent
-from agent.report_generator import generate_report
-from memory.memory_agent import (
-    save_memory,
-    get_memory
-)
+# from agent.executor_agent import executor_agent
+# from agent.report_generator import generate_report
+# from memory.memory_agent import (
+    # save_memory,
+#     get_memory
+# )
 
-query = "Analyze Tesla stock"
+# query = "Analyze Tesla stock"
 
-research_data = executor_agent("TSLA")
+# research_data = executor_agent("TSLA")
 
-report = generate_report(
-    query,
-    research_data
-)
+# report = generate_report(
+#     query,
+#     research_data
+# )
 
-save_memory(
-    query,
-    report
-)
+# save_memory(
+#     query,
+#     report
+# )
 
-print(get_memory())
+# print(get_memory())
+from graph.graph_builder import graph
+
+initial_state = {
+    "query": "Give me Microsoft financial analysis",
+    "retry_count": 0
+}
+
+result = graph.invoke(initial_state)
+
+print(result["report"])
