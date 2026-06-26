@@ -32,6 +32,23 @@ This project was developed as part of **ZeTheta Project 1A**.
 
 ---
 
+# ✨ Features
+
+- 🔍 Automatic company symbol extraction from natural language queries
+- 📊 Financial data collection from multiple trusted sources
+- 📰 Latest financial news aggregation
+- 📄 SEC EDGAR filing retrieval
+- 🤖 LangGraph-based multi-agent workflow
+- 🧠 Persistent memory for previous research
+- 📈 Single-company equity research reports
+- ⚖️ Multi-company comparison reports
+- 📝 Automated professional report generation using Gemini AI
+- 🌐 Interactive Streamlit web interface
+- 💾 Automatic report saving
+- ✅ Evaluation agent for validating research completeness
+
+---
+
 # 🎥 Project Demo
 
 A complete working demonstration of the project is available below.
@@ -90,5 +107,152 @@ The demo showcases:
 * 📈 Multi-Company Comparison
 * 📁 Automatic Report Saving
 * 🌐 Interactive Streamlit Web Interface
+
+---
+
+# 🤖 Multi-Agent Architecture
+
+The project follows a modular multi-agent architecture built with **LangGraph**.
+
+| Agent | Responsibility |
+|--------|----------------|
+| Planner Agent | Understands the user query and creates an execution plan |
+| Company Symbol Agent | Converts company names into stock symbols |
+| Executor Agent | Collects financial information using registered tools |
+| Evaluation Agent | Validates collected research data |
+| Revision Agent | Handles retries when evaluation fails |
+| Report Generator | Generates professional investment reports |
+| Memory Agent | Stores completed reports for future retrieval |
+| Retrieval Agent | Searches previous reports from memory |
+
+---
+
+# 🛠 Tool Registry
+
+The research agent utilizes multiple specialized tools.
+
+| Tool | Purpose |
+|------|----------|
+| Company Profile Tool | Fetch company profile |
+| Financial Data Tool | Revenue, assets, liabilities, profit |
+| News Tool | Latest financial news |
+| SEC EDGAR Tool | SEC filings retrieval |
+| Company Symbol Tool | Company → Stock ticker |
+| Multi Company Symbol Tool | Extract multiple symbols |
+| Executor Tool | Execute all research tools |
+| Multi Executor Tool | Execute tools for multiple companies |
+| Report Generator | Generate investment reports |
+| Memory Retrieval Tool | Retrieve previous reports |
+
+---
+
+# 🔄 Workflow
+
+User Query
+↓
+Planner Agent
+↓
+Company Symbol Extraction
+↓
+Financial Research Execution
+↓
+Evaluation
+↓
+Revision (if required)
+↓
+Professional Report Generation
+↓
+Memory Storage
+↓
+Display in Streamlit
+
+---
+
+# 📂 Project Structure
+
+```
+agent/
+evaluation/
+graph/
+memory/
+results/
+sec-edgar-filings/
+tests/
+tools/
+docs/
+
+app.py
+main.py
+requirements.txt
+README.md
+```
+
+---
+
+# 💻 Technologies Used
+
+- Python
+- LangGraph
+- Streamlit
+- Google Gemini API
+- SEC EDGAR
+- yFinance
+- BeautifulSoup
+- Requests
+- Markdown
+
+---
+
+# ⚙ Installation
+
+```bash
+git clone https://github.com/TanishaKrishnamurthi/zetheta-autonomous-financial-research-agent.git
+
+cd zetheta-autonomous-financial-research-agent
+
+pip install -r requirements.txt
+```
+
+---
+
+# 🔑 Environment Variables
+
+Create a `.env` file in the project root.
+
+Example:
+
+```
+GEMINI_API_KEY=YOUR_API_KEY
+TAVILY_API_KEY=YOUR_API_KEY
+SEC_USER_NAME=YOUR_NAME
+SEC_USER_EMAIL=YOUR_EMAIL
+```
+
+A sample template is provided in `.env.example`.
+
+---
+
+# ▶ Running the Project
+
+Start the Streamlit application.
+
+```bash
+streamlit run app.py
+```
+
+or execute
+
+```bash
+python main.py
+```
+---
+
+# 👩‍💻 Author
+
+**Tanisha Krishnamurthi Kairamkonda**
+
+Lokmanya Tilak College of Engineering
+
+ZeTheta Internship Project – Project 1A
 
 ---
