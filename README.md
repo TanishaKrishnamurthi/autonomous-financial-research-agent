@@ -247,7 +247,7 @@ python main.py
 ```
 ---
 
-# 👩‍💻 Author
+#  Author
 
 **Tanisha Krishnamurthi Kairamkonda**
 
